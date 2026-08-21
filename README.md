@@ -1,3 +1,5 @@
+
+
 # compete - Competitive Intelligence Platform
 
 **Watch every move your competitors make.** compete runs scheduled agents over a
@@ -55,6 +57,7 @@ Requires [`uv`](https://docs.astral.sh/uv/) (handles Python 3.12 automatically).
 ```bash
 # 1. Install dependencies into a local venv (all extras for the full demo)
 uv sync --extra dev --extra dbt --extra api --extra report
+uv run playwright install chromium   # browser binaries for dynamic pages
 
 # 2. Configure environment
 cp .env.example .env            # Windows: copy .env.example .env
